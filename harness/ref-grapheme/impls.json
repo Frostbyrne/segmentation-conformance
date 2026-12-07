@@ -1,0 +1,95 @@
+{
+ "impls": [
+  {
+   "name": "ref-grapheme",
+   "cmd": [
+    "python3",
+    "-I",
+    "{dir}/ref_grapheme.py",
+    "--version",
+    "18.0.0"
+   ],
+   "version": "in-tree (pure Python, no deps)",
+   "note": "self-test reference; data from data/18.0.0",
+   "selftest": true
+  },
+  {
+   "name": "ref-grapheme-17.0.0",
+   "cmd": [
+    "python3",
+    "-I",
+    "{dir}/ref_grapheme.py",
+    "--version",
+    "17.0.0"
+   ],
+   "version": "in-tree (pure Python, no deps)",
+   "note": "self-test reference; data from data/17.0.0",
+   "selftest": true
+  },
+  {
+   "name": "ref-grapheme-16.0.0",
+   "cmd": [
+    "python3",
+    "-I",
+    "{dir}/ref_grapheme.py",
+    "--version",
+    "16.0.0"
+   ],
+   "version": "in-tree (pure Python, no deps)",
+   "note": "self-test reference; data from data/16.0.0",
+   "selftest": true
+  },
+  {
+   "name": "ref-grapheme-15.1.0",
+   "cmd": [
+    "python3",
+    "-I",
+    "{dir}/ref_grapheme.py",
+    "--version",
+    "15.1.0"
+   ],
+   "version": "in-tree (pure Python, no deps)",
+   "note": "self-test reference; data from data/15.1.0",
+   "selftest": true
+  },
+  {
+   "name": "ref-grapheme-15.0.0",
+   "cmd": [
+    "python3",
+    "-I",
+    "{dir}/ref_grapheme.py",
+    "--version",
+    "15.0.0"
+   ],
+   "version": "in-tree (pure Python, no deps)",
+   "note": "self-test reference; data from data/15.0.0",
+   "selftest": true
+  },
+  {
+   "name": "ref-grapheme-14.0.0",
+   "cmd": [
+    "python3",
+    "-I",
+    "{dir}/ref_grapheme.py",
+    "--version",
+    "14.0.0"
+   ],
+   "version": "in-tree (pure Python, no deps)",
+   "note": "self-test reference; data from data/14.0.0",
+   "selftest": true
+  },
+  {
+   "name": "ref-grapheme-13.0.0",
+   "cmd": [
+    "python3",
+    "-I",
+    "{dir}/ref_grapheme.py",
+    "--version",
+    "13.0.0"
+   ],
+   "version": "in-tree (pure Python, no deps)",
+   "note": "self-test reference; data from data/13.0.0",
+   "selftest": true
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "seg-c-js-harness",
+  "private": true,
+  "description": "pinned JS segmentation libraries for the c-js harness",
+  "dependencies": {
+    "graphemer": "1.4.0",
+    "grapheme-splitter": "1.0.4",
+    "@formatjs/intl-segmenter": "12.3.5",
+    "linebreak": "2.2.0"
+  }
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this lab or its results, please cite it as below."
+title: "segmentation-conformance: Unicode text segmentation (UAX #29, UAX #14) conformance across ecosystems"
+authors:
+  - name: "James Byrne"
+  - name: "Claude (Anthropic, claude-opus-5-5), autonomous agent"
+type: software
+repository-code: "https://github.com/Frostbyrne/segmentation-conformance"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-07"
+keywords: [unicode, uax29, uax14, grapheme-cluster, line-breaking, conformance]

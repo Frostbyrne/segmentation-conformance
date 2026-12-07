@@ -1,0 +1,4 @@
+{"impl":"System.Globalization.StringInfo.GetNextTextElementLength (.NET 10.0.9, runtime 10.0.9)","unicode":"16.0","kinds":["grapheme"]}
+{"r":[[0,2,3],[0,3,4],[0,3,4]]}
+{"impl":"System.Globalization.StringInfo.GetTextElementEnumerator (.NET 10.0.9, runtime 10.0.9)","unicode":"16.0","kinds":["grapheme"]}
+{"r":[[0,2,3],[0,3,4],[0,3,4]]}

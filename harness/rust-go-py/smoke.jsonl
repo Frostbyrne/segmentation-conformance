@@ -1,0 +1,8 @@
+{"op":"info"}
+{"op":"seg","kind":"grapheme","s":["क्ष","👨‍👩‍👧","🇺🇸🇬🇧","é","\r\n","👍🏽"]}
+{"op":"seg","kind":"word","s":["can't stop","3.14 is pi"]}
+{"op":"seg","kind":"sentence","s":["Hi. How are you? Fine."]}
+{"op":"seg","kind":"line","s":["Hello world","a-b c"]}
+{"op":"seg","kind":"grapheme","s":[""]}
+not json
+{"op":"bogus"}

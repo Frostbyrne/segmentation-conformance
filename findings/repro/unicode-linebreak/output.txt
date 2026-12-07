@@ -1,0 +1,4 @@
+unicode-linebreak UNICODE_VERSION = (15, 0, 0)
+AL + U+2329 (OP, ea=W)                        expected [1, 4] got [4] MISMATCH
+AL AL + U+FF08 (OP, ea=F) + KATAKANA          expected [2, 8] got [8] MISMATCH
+unassigned ExtPict U+1F02C + EM U+1F3FF       expected [8] got [4, 8] MISMATCH

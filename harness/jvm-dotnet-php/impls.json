@@ -1,0 +1,55 @@
+{
+ "impls": [
+  {
+   "name": "java-text-jdk21",
+   "cmd": ["{dir}/vendor/jdk-21.0.13.1+2/bin/java", "-XX:ActiveProcessorCount=1", "-XX:+UseSerialGC", "-Xss16m", "-cp", "{dir}/build/java:{dir}/vendor/icu4j-79.1.jar", "Seg", "jdk"],
+   "version": "Temurin 21.0.13.1+2 (adoptium, sha256 pinned in build.sh)",
+   "note": "java.text.BreakIterator.get{Character,Word,Sentence,Line}Instance(Locale.ROOT); unicode = probe of Character.getType (JDK has no API)",
+   "timeout_s": 300
+  },
+  {
+   "name": "java-text-jdk26",
+   "cmd": ["/usr/lib/jvm/java-26-openjdk/bin/java", "-XX:ActiveProcessorCount=1", "-XX:+UseSerialGC", "-Xss16m", "-cp", "{dir}/build/java:{dir}/vendor/icu4j-79.1.jar", "Seg", "jdk"],
+   "version": "system OpenJDK 26.0.2 (Arch/CachyOS package, not pinned)",
+   "note": "same harness as java-text-jdk21 on the distro JDK 26",
+   "timeout_s": 300
+  },
+  {
+   "name": "icu4j",
+   "cmd": ["{dir}/vendor/jdk-21.0.13.1+2/bin/java", "-XX:ActiveProcessorCount=1", "-XX:+UseSerialGC", "-Xss16m", "-cp", "{dir}/build/java:{dir}/vendor/icu4j-79.1.jar", "Seg", "icu4j"],
+   "version": "ICU4J 79.1 (Maven Central, sha256 pinned) on Temurin 21.0.13.1+2",
+   "note": "com.ibm.icu.text.BreakIterator.get*Instance(ULocale.ROOT); line = default (normal) line breaker",
+   "timeout_s": 300
+  },
+  {
+   "name": "dotnet-stringinfo",
+   "cmd": ["{dir}/build/dotnet/seg_dotnet", "stringinfo"],
+   "env": {"DOTNET_CLI_TELEMETRY_OPTOUT": "1", "DOTNET_gcServer": "0", "DOTNET_PROCESSOR_COUNT": "1"},
+   "version": "system .NET SDK 10.0.301, Microsoft.NETCore.App 10.0.9 (not pinned; RollForward=LatestPatch)",
+   "note": "StringInfo.GetNextTextElementLength (UAX #29 extended grapheme clusters); grapheme only; unicode = probe of CharUnicodeInfo",
+   "timeout_s": 300
+  },
+  {
+   "name": "dotnet-textelementenumerator",
+   "cmd": ["{dir}/build/dotnet/seg_dotnet", "tee"],
+   "env": {"DOTNET_CLI_TELEMETRY_OPTOUT": "1", "DOTNET_gcServer": "0", "DOTNET_PROCESSOR_COUNT": "1"},
+   "version": "system .NET SDK 10.0.301, Microsoft.NETCore.App 10.0.9 (not pinned; RollForward=LatestPatch)",
+   "note": "StringInfo.GetTextElementEnumerator; grapheme only",
+   "timeout_s": 300
+  },
+  {
+   "name": "php-intl-grapheme_str_split",
+   "cmd": ["php", "-n", "-d", "extension=intl", "{dir}/php/seg.php", "split"],
+   "version": "system PHP 8.5.8 ext/intl (ICU 78.3; not pinned)",
+   "note": "grapheme_str_split(); grapheme only",
+   "timeout_s": 300
+  },
+  {
+   "name": "php-intl-breakiterator",
+   "cmd": ["php", "-n", "-d", "extension=intl", "{dir}/php/seg.php", "ibi"],
+   "version": "system PHP 8.5.8 ext/intl (ICU 78.3; not pinned)",
+   "note": "IntlBreakIterator::create{Character,Word,Sentence,Line}Instance('root'); UTF-8 byte offsets -> code points",
+   "timeout_s": 300
+  }
+ ]
+}

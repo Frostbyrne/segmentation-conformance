@@ -1,0 +1,8 @@
+[package]
+name = "repro-unicode-linebreak"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+unicode-linebreak = "=0.1.5"

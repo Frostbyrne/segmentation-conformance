@@ -1,0 +1,17 @@
+[package]
+name = "seg-rs"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+unicode-segmentation = "=1.13.3"
+unicode-linebreak = "=0.1.5"
+icu_segmenter = { version = "=2.4.0", features = ["unstable"] }
+finl_unicode = "=1.5.1"
+serde_json = "=1.0.157"
+
+[profile.release]
+opt-level = 3
+codegen-units = 16
+debug = false

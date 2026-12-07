@@ -1,0 +1,1999 @@
+{
+ "name": "formatjs-intl-segmenter",
+ "impl": "@formatjs/intl-segmenter 12.3.5 (on Node v22.23.4)",
+ "unicode_reported": "",
+ "native": "17.0.0",
+ "version_match": "registry override 17.0.0 (exact)",
+ "latest": "18.0.0",
+ "kinds": [
+  "grapheme",
+  "word",
+  "sentence"
+ ],
+ "spec_version": "@formatjs/intl-segmenter 12.3.5 (npm, exact pin)",
+ "status": "ok",
+ "ts": 1796678578.2739067,
+ "runs": {
+  "grapheme@13.0.0": {
+   "kind": "grapheme",
+   "version": "13.0.0",
+   "n": 602,
+   "PASS": 601,
+   "MISMATCH": 1,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 0.9983388704318937,
+   "written": 1,
+   "secs": 0.02,
+   "rules": {
+    "GB999": {
+     "cases": 306,
+     "pass": 306,
+     "fail_pos": 0
+    },
+    "GB9": {
+     "cases": 304,
+     "pass": 303,
+     "fail_pos": 0
+    },
+    "GB5": {
+     "cases": 94,
+     "pass": 94,
+     "fail_pos": 0
+    },
+    "GB9a": {
+     "cases": 32,
+     "pass": 32,
+     "fail_pos": 0
+    },
+    "GB4": {
+     "cases": 102,
+     "pass": 102,
+     "fail_pos": 0
+    },
+    "GB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB12": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB9b": {
+     "cases": 11,
+     "pass": 11,
+     "fail_pos": 0
+    },
+    "GB6": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB7": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB8": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "GB13": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "GB11": {
+     "cases": 4,
+     "pass": 3,
+     "fail_pos": 1
+    }
+   }
+  },
+  "grapheme@14.0.0": {
+   "kind": "grapheme",
+   "version": "14.0.0",
+   "n": 602,
+   "PASS": 601,
+   "MISMATCH": 1,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 0.9983388704318937,
+   "written": 1,
+   "secs": 0.01,
+   "rules": {
+    "GB999": {
+     "cases": 306,
+     "pass": 306,
+     "fail_pos": 0
+    },
+    "GB9": {
+     "cases": 304,
+     "pass": 303,
+     "fail_pos": 0
+    },
+    "GB5": {
+     "cases": 94,
+     "pass": 94,
+     "fail_pos": 0
+    },
+    "GB9a": {
+     "cases": 32,
+     "pass": 32,
+     "fail_pos": 0
+    },
+    "GB4": {
+     "cases": 102,
+     "pass": 102,
+     "fail_pos": 0
+    },
+    "GB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB12": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB9b": {
+     "cases": 11,
+     "pass": 11,
+     "fail_pos": 0
+    },
+    "GB6": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB7": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB8": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "GB13": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "GB11": {
+     "cases": 4,
+     "pass": 3,
+     "fail_pos": 1
+    }
+   }
+  },
+  "grapheme@15.0.0": {
+   "kind": "grapheme",
+   "version": "15.0.0",
+   "n": 602,
+   "PASS": 601,
+   "MISMATCH": 1,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 0.9983388704318937,
+   "written": 1,
+   "secs": 0.01,
+   "rules": {
+    "GB999": {
+     "cases": 306,
+     "pass": 306,
+     "fail_pos": 0
+    },
+    "GB9": {
+     "cases": 304,
+     "pass": 303,
+     "fail_pos": 0
+    },
+    "GB5": {
+     "cases": 94,
+     "pass": 94,
+     "fail_pos": 0
+    },
+    "GB9a": {
+     "cases": 32,
+     "pass": 32,
+     "fail_pos": 0
+    },
+    "GB4": {
+     "cases": 102,
+     "pass": 102,
+     "fail_pos": 0
+    },
+    "GB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB12": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB9b": {
+     "cases": 11,
+     "pass": 11,
+     "fail_pos": 0
+    },
+    "GB6": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB7": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB8": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "GB13": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "GB11": {
+     "cases": 4,
+     "pass": 3,
+     "fail_pos": 1
+    }
+   }
+  },
+  "grapheme@15.1.0": {
+   "kind": "grapheme",
+   "version": "15.1.0",
+   "n": 1187,
+   "PASS": 1186,
+   "MISMATCH": 1,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 0.9991575400168492,
+   "written": 1,
+   "secs": 0.02,
+   "rules": {
+    "GB999": {
+     "cases": 569,
+     "pass": 569,
+     "fail_pos": 0
+    },
+    "GB9": {
+     "cases": 673,
+     "pass": 672,
+     "fail_pos": 0
+    },
+    "GB5": {
+     "cases": 136,
+     "pass": 136,
+     "fail_pos": 0
+    },
+    "GB9a": {
+     "cases": 91,
+     "pass": 91,
+     "fail_pos": 0
+    },
+    "GB4": {
+     "cases": 144,
+     "pass": 144,
+     "fail_pos": 0
+    },
+    "GB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB12": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB9b": {
+     "cases": 27,
+     "pass": 27,
+     "fail_pos": 0
+    },
+    "GB6": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB7": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB8": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "GB13": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "GB11": {
+     "cases": 4,
+     "pass": 3,
+     "fail_pos": 1
+    },
+    "GB9c": {
+     "cases": 7,
+     "pass": 7,
+     "fail_pos": 0
+    }
+   }
+  },
+  "grapheme@16.0.0": {
+   "kind": "grapheme",
+   "version": "16.0.0",
+   "n": 1093,
+   "PASS": 1092,
+   "MISMATCH": 1,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 0.9990850869167429,
+   "written": 1,
+   "secs": 0.01,
+   "rules": {
+    "GB999": {
+     "cases": 543,
+     "pass": 543,
+     "fail_pos": 0
+    },
+    "GB9": {
+     "cases": 600,
+     "pass": 599,
+     "fail_pos": 0
+    },
+    "GB5": {
+     "cases": 130,
+     "pass": 130,
+     "fail_pos": 0
+    },
+    "GB9a": {
+     "cases": 87,
+     "pass": 87,
+     "fail_pos": 0
+    },
+    "GB4": {
+     "cases": 138,
+     "pass": 138,
+     "fail_pos": 0
+    },
+    "GB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB12": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB9b": {
+     "cases": 27,
+     "pass": 27,
+     "fail_pos": 0
+    },
+    "GB6": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB7": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB8": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "GB13": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "GB11": {
+     "cases": 4,
+     "pass": 3,
+     "fail_pos": 1
+    },
+    "GB9c": {
+     "cases": 7,
+     "pass": 7,
+     "fail_pos": 0
+    }
+   }
+  },
+  "grapheme@17.0.0": {
+   "kind": "grapheme",
+   "version": "17.0.0",
+   "n": 766,
+   "PASS": 766,
+   "MISMATCH": 0,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 1.0,
+   "written": 0,
+   "secs": 0.01,
+   "rules": {
+    "GB4": {
+     "cases": 114,
+     "pass": 114,
+     "fail_pos": 0
+    },
+    "GB5": {
+     "cases": 106,
+     "pass": 106,
+     "fail_pos": 0
+    },
+    "GB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB9": {
+     "cases": 414,
+     "pass": 414,
+     "fail_pos": 0
+    },
+    "GB999": {
+     "cases": 391,
+     "pass": 391,
+     "fail_pos": 0
+    },
+    "GB9a": {
+     "cases": 37,
+     "pass": 37,
+     "fail_pos": 0
+    },
+    "GB12": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB9b": {
+     "cases": 12,
+     "pass": 12,
+     "fail_pos": 0
+    },
+    "GB6": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB7": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB8": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "GB13": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "GB11": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "GB9c": {
+     "cases": 16,
+     "pass": 16,
+     "fail_pos": 0
+    }
+   }
+  },
+  "grapheme@18.0.0": {
+   "kind": "grapheme",
+   "version": "18.0.0",
+   "n": 853,
+   "PASS": 843,
+   "MISMATCH": 10,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 0.9882766705744431,
+   "written": 10,
+   "secs": 0.01,
+   "rules": {
+    "GB4": {
+     "cases": 120,
+     "pass": 120,
+     "fail_pos": 0
+    },
+    "GB5": {
+     "cases": 112,
+     "pass": 112,
+     "fail_pos": 0
+    },
+    "GB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB9": {
+     "cases": 458,
+     "pass": 453,
+     "fail_pos": 0
+    },
+    "GB999": {
+     "cases": 448,
+     "pass": 448,
+     "fail_pos": 0
+    },
+    "GB9a": {
+     "cases": 39,
+     "pass": 39,
+     "fail_pos": 0
+    },
+    "GB9c": {
+     "cases": 26,
+     "pass": 16,
+     "fail_pos": 10
+    },
+    "GB12": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "GB9b": {
+     "cases": 13,
+     "pass": 13,
+     "fail_pos": 0
+    },
+    "GB6": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB7": {
+     "cases": 5,
+     "pass": 5,
+     "fail_pos": 0
+    },
+    "GB8": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "GB13": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "GB11": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    }
+   }
+  },
+  "word@13.0.0": {
+   "kind": "word",
+   "version": "13.0.0",
+   "n": 1823,
+   "PASS": 1821,
+   "MISMATCH": 2,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 0.9989029072956664,
+   "written": 2,
+   "secs": 0.04,
+   "rules": {
+    "WB999": {
+     "cases": 1419,
+     "pass": 1419,
+     "fail_pos": 0
+    },
+    "WB4": {
+     "cases": 1020,
+     "pass": 1018,
+     "fail_pos": 0
+    },
+    "WB3b": {
+     "cases": 166,
+     "pass": 166,
+     "fail_pos": 0
+    },
+    "WB3a": {
+     "cases": 174,
+     "pass": 174,
+     "fail_pos": 0
+    },
+    "WB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB13": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB13a": {
+     "cases": 86,
+     "pass": 86,
+     "fail_pos": 0
+    },
+    "WB5": {
+     "cases": 44,
+     "pass": 44,
+     "fail_pos": 0
+    },
+    "WB9": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB10": {
+     "cases": 15,
+     "pass": 15,
+     "fail_pos": 0
+    },
+    "WB8": {
+     "cases": 11,
+     "pass": 11,
+     "fail_pos": 0
+    },
+    "WB13b": {
+     "cases": 100,
+     "pass": 100,
+     "fail_pos": 0
+    },
+    "WB15": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB7a": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB3d": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB3c": {
+     "cases": 9,
+     "pass": 7,
+     "fail_pos": 2
+    },
+    "WB6": {
+     "cases": 43,
+     "pass": 43,
+     "fail_pos": 0
+    },
+    "WB7": {
+     "cases": 43,
+     "pass": 43,
+     "fail_pos": 0
+    },
+    "WB11": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB12": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB7b": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB7c": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB16": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    }
+   }
+  },
+  "word@14.0.0": {
+   "kind": "word",
+   "version": "14.0.0",
+   "n": 1823,
+   "PASS": 1821,
+   "MISMATCH": 2,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 0.9989029072956664,
+   "written": 2,
+   "secs": 0.03,
+   "rules": {
+    "WB999": {
+     "cases": 1419,
+     "pass": 1419,
+     "fail_pos": 0
+    },
+    "WB4": {
+     "cases": 1020,
+     "pass": 1018,
+     "fail_pos": 0
+    },
+    "WB3b": {
+     "cases": 166,
+     "pass": 166,
+     "fail_pos": 0
+    },
+    "WB3a": {
+     "cases": 174,
+     "pass": 174,
+     "fail_pos": 0
+    },
+    "WB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB13": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB13a": {
+     "cases": 86,
+     "pass": 86,
+     "fail_pos": 0
+    },
+    "WB5": {
+     "cases": 44,
+     "pass": 44,
+     "fail_pos": 0
+    },
+    "WB9": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB10": {
+     "cases": 15,
+     "pass": 15,
+     "fail_pos": 0
+    },
+    "WB8": {
+     "cases": 11,
+     "pass": 11,
+     "fail_pos": 0
+    },
+    "WB13b": {
+     "cases": 100,
+     "pass": 100,
+     "fail_pos": 0
+    },
+    "WB15": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB7a": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB3d": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB3c": {
+     "cases": 9,
+     "pass": 7,
+     "fail_pos": 2
+    },
+    "WB6": {
+     "cases": 43,
+     "pass": 43,
+     "fail_pos": 0
+    },
+    "WB7": {
+     "cases": 43,
+     "pass": 43,
+     "fail_pos": 0
+    },
+    "WB11": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB12": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB7b": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB7c": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB16": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    }
+   }
+  },
+  "word@15.0.0": {
+   "kind": "word",
+   "version": "15.0.0",
+   "n": 1823,
+   "PASS": 1821,
+   "MISMATCH": 2,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 0.9989029072956664,
+   "written": 2,
+   "secs": 0.03,
+   "rules": {
+    "WB999": {
+     "cases": 1419,
+     "pass": 1419,
+     "fail_pos": 0
+    },
+    "WB4": {
+     "cases": 1020,
+     "pass": 1018,
+     "fail_pos": 0
+    },
+    "WB3b": {
+     "cases": 166,
+     "pass": 166,
+     "fail_pos": 0
+    },
+    "WB3a": {
+     "cases": 174,
+     "pass": 174,
+     "fail_pos": 0
+    },
+    "WB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB13": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB13a": {
+     "cases": 86,
+     "pass": 86,
+     "fail_pos": 0
+    },
+    "WB5": {
+     "cases": 44,
+     "pass": 44,
+     "fail_pos": 0
+    },
+    "WB9": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB10": {
+     "cases": 15,
+     "pass": 15,
+     "fail_pos": 0
+    },
+    "WB8": {
+     "cases": 11,
+     "pass": 11,
+     "fail_pos": 0
+    },
+    "WB13b": {
+     "cases": 100,
+     "pass": 100,
+     "fail_pos": 0
+    },
+    "WB15": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB7a": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB3d": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB3c": {
+     "cases": 9,
+     "pass": 7,
+     "fail_pos": 2
+    },
+    "WB6": {
+     "cases": 43,
+     "pass": 43,
+     "fail_pos": 0
+    },
+    "WB7": {
+     "cases": 43,
+     "pass": 43,
+     "fail_pos": 0
+    },
+    "WB11": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB12": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB7b": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB7c": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB16": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    }
+   }
+  },
+  "word@15.1.0": {
+   "kind": "word",
+   "version": "15.1.0",
+   "n": 1826,
+   "PASS": 1824,
+   "MISMATCH": 2,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 0.9989047097480832,
+   "written": 2,
+   "secs": 0.02,
+   "rules": {
+    "WB999": {
+     "cases": 1421,
+     "pass": 1421,
+     "fail_pos": 0
+    },
+    "WB4": {
+     "cases": 1021,
+     "pass": 1019,
+     "fail_pos": 0
+    },
+    "WB3b": {
+     "cases": 166,
+     "pass": 166,
+     "fail_pos": 0
+    },
+    "WB3a": {
+     "cases": 174,
+     "pass": 174,
+     "fail_pos": 0
+    },
+    "WB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB13": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB13a": {
+     "cases": 86,
+     "pass": 86,
+     "fail_pos": 0
+    },
+    "WB5": {
+     "cases": 47,
+     "pass": 47,
+     "fail_pos": 0
+    },
+    "WB9": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB10": {
+     "cases": 15,
+     "pass": 15,
+     "fail_pos": 0
+    },
+    "WB8": {
+     "cases": 12,
+     "pass": 12,
+     "fail_pos": 0
+    },
+    "WB13b": {
+     "cases": 100,
+     "pass": 100,
+     "fail_pos": 0
+    },
+    "WB15": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB7a": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB3d": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB3c": {
+     "cases": 9,
+     "pass": 7,
+     "fail_pos": 2
+    },
+    "WB6": {
+     "cases": 43,
+     "pass": 43,
+     "fail_pos": 0
+    },
+    "WB7": {
+     "cases": 43,
+     "pass": 43,
+     "fail_pos": 0
+    },
+    "WB11": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB12": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB7b": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB7c": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB16": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    }
+   }
+  },
+  "word@16.0.0": {
+   "kind": "word",
+   "version": "16.0.0",
+   "n": 1826,
+   "PASS": 1824,
+   "MISMATCH": 2,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 0.9989047097480832,
+   "written": 2,
+   "secs": 0.02,
+   "rules": {
+    "WB999": {
+     "cases": 1421,
+     "pass": 1421,
+     "fail_pos": 0
+    },
+    "WB4": {
+     "cases": 1021,
+     "pass": 1019,
+     "fail_pos": 0
+    },
+    "WB3b": {
+     "cases": 166,
+     "pass": 166,
+     "fail_pos": 0
+    },
+    "WB3a": {
+     "cases": 174,
+     "pass": 174,
+     "fail_pos": 0
+    },
+    "WB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB13": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB13a": {
+     "cases": 86,
+     "pass": 86,
+     "fail_pos": 0
+    },
+    "WB5": {
+     "cases": 47,
+     "pass": 47,
+     "fail_pos": 0
+    },
+    "WB9": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB10": {
+     "cases": 15,
+     "pass": 15,
+     "fail_pos": 0
+    },
+    "WB8": {
+     "cases": 12,
+     "pass": 12,
+     "fail_pos": 0
+    },
+    "WB13b": {
+     "cases": 100,
+     "pass": 100,
+     "fail_pos": 0
+    },
+    "WB15": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB7a": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB3d": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB3c": {
+     "cases": 9,
+     "pass": 7,
+     "fail_pos": 2
+    },
+    "WB6": {
+     "cases": 43,
+     "pass": 43,
+     "fail_pos": 0
+    },
+    "WB7": {
+     "cases": 43,
+     "pass": 43,
+     "fail_pos": 0
+    },
+    "WB11": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB12": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB7b": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB7c": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB16": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    }
+   }
+  },
+  "word@17.0.0": {
+   "kind": "word",
+   "version": "17.0.0",
+   "n": 1944,
+   "PASS": 1944,
+   "MISMATCH": 0,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 1.0,
+   "written": 0,
+   "secs": 0.02,
+   "rules": {
+    "WB3a": {
+     "cases": 180,
+     "pass": 180,
+     "fail_pos": 0
+    },
+    "WB3b": {
+     "cases": 172,
+     "pass": 172,
+     "fail_pos": 0
+    },
+    "WB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB4": {
+     "cases": 1086,
+     "pass": 1086,
+     "fail_pos": 0
+    },
+    "WB999": {
+     "cases": 1497,
+     "pass": 1497,
+     "fail_pos": 0
+    },
+    "WB13": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB13a": {
+     "cases": 88,
+     "pass": 88,
+     "fail_pos": 0
+    },
+    "WB5": {
+     "cases": 69,
+     "pass": 69,
+     "fail_pos": 0
+    },
+    "WB9": {
+     "cases": 41,
+     "pass": 41,
+     "fail_pos": 0
+    },
+    "WB10": {
+     "cases": 17,
+     "pass": 17,
+     "fail_pos": 0
+    },
+    "WB8": {
+     "cases": 12,
+     "pass": 12,
+     "fail_pos": 0
+    },
+    "WB13b": {
+     "cases": 102,
+     "pass": 102,
+     "fail_pos": 0
+    },
+    "WB15": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB7a": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB3c": {
+     "cases": 8,
+     "pass": 8,
+     "fail_pos": 0
+    },
+    "WB3d": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB6": {
+     "cases": 49,
+     "pass": 49,
+     "fail_pos": 0
+    },
+    "WB7": {
+     "cases": 49,
+     "pass": 49,
+     "fail_pos": 0
+    },
+    "WB11": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB12": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB7b": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB7c": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB16": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    }
+   }
+  },
+  "word@18.0.0": {
+   "kind": "word",
+   "version": "18.0.0",
+   "n": 1944,
+   "PASS": 1944,
+   "MISMATCH": 0,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 1.0,
+   "written": 0,
+   "secs": 0.02,
+   "rules": {
+    "WB3a": {
+     "cases": 180,
+     "pass": 180,
+     "fail_pos": 0
+    },
+    "WB3b": {
+     "cases": 172,
+     "pass": 172,
+     "fail_pos": 0
+    },
+    "WB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB4": {
+     "cases": 1086,
+     "pass": 1086,
+     "fail_pos": 0
+    },
+    "WB999": {
+     "cases": 1497,
+     "pass": 1497,
+     "fail_pos": 0
+    },
+    "WB13": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB13a": {
+     "cases": 88,
+     "pass": 88,
+     "fail_pos": 0
+    },
+    "WB5": {
+     "cases": 69,
+     "pass": 69,
+     "fail_pos": 0
+    },
+    "WB9": {
+     "cases": 41,
+     "pass": 41,
+     "fail_pos": 0
+    },
+    "WB10": {
+     "cases": 17,
+     "pass": 17,
+     "fail_pos": 0
+    },
+    "WB8": {
+     "cases": 12,
+     "pass": 12,
+     "fail_pos": 0
+    },
+    "WB13b": {
+     "cases": 102,
+     "pass": 102,
+     "fail_pos": 0
+    },
+    "WB15": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB7a": {
+     "cases": 3,
+     "pass": 3,
+     "fail_pos": 0
+    },
+    "WB3c": {
+     "cases": 8,
+     "pass": 8,
+     "fail_pos": 0
+    },
+    "WB3d": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "WB6": {
+     "cases": 49,
+     "pass": 49,
+     "fail_pos": 0
+    },
+    "WB7": {
+     "cases": 49,
+     "pass": 49,
+     "fail_pos": 0
+    },
+    "WB11": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB12": {
+     "cases": 31,
+     "pass": 31,
+     "fail_pos": 0
+    },
+    "WB7b": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB7c": {
+     "cases": 1,
+     "pass": 1,
+     "fail_pos": 0
+    },
+    "WB16": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    }
+   }
+  },
+  "sentence@13.0.0": {
+   "kind": "sentence",
+   "version": "13.0.0",
+   "n": 502,
+   "PASS": 502,
+   "MISMATCH": 0,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 1.0,
+   "written": 0,
+   "secs": 0.01,
+   "rules": {
+    "SB998": {
+     "cases": 349,
+     "pass": 349,
+     "fail_pos": 0
+    },
+    "SB5": {
+     "cases": 243,
+     "pass": 243,
+     "fail_pos": 0
+    },
+    "SB4": {
+     "cases": 92,
+     "pass": 92,
+     "fail_pos": 0
+    },
+    "SB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "SB11": {
+     "cases": 36,
+     "pass": 36,
+     "fail_pos": 0
+    },
+    "SB9": {
+     "cases": 38,
+     "pass": 38,
+     "fail_pos": 0
+    },
+    "SB8": {
+     "cases": 16,
+     "pass": 16,
+     "fail_pos": 0
+    },
+    "SB6": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "SB8a": {
+     "cases": 14,
+     "pass": 14,
+     "fail_pos": 0
+    },
+    "SB7": {
+     "cases": 10,
+     "pass": 10,
+     "fail_pos": 0
+    },
+    "SB10": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    }
+   }
+  },
+  "sentence@14.0.0": {
+   "kind": "sentence",
+   "version": "14.0.0",
+   "n": 502,
+   "PASS": 502,
+   "MISMATCH": 0,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 1.0,
+   "written": 0,
+   "secs": 0.01,
+   "rules": {
+    "SB998": {
+     "cases": 349,
+     "pass": 349,
+     "fail_pos": 0
+    },
+    "SB5": {
+     "cases": 243,
+     "pass": 243,
+     "fail_pos": 0
+    },
+    "SB4": {
+     "cases": 92,
+     "pass": 92,
+     "fail_pos": 0
+    },
+    "SB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "SB11": {
+     "cases": 36,
+     "pass": 36,
+     "fail_pos": 0
+    },
+    "SB9": {
+     "cases": 38,
+     "pass": 38,
+     "fail_pos": 0
+    },
+    "SB8": {
+     "cases": 16,
+     "pass": 16,
+     "fail_pos": 0
+    },
+    "SB6": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "SB8a": {
+     "cases": 14,
+     "pass": 14,
+     "fail_pos": 0
+    },
+    "SB7": {
+     "cases": 10,
+     "pass": 10,
+     "fail_pos": 0
+    },
+    "SB10": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    }
+   }
+  },
+  "sentence@15.0.0": {
+   "kind": "sentence",
+   "version": "15.0.0",
+   "n": 502,
+   "PASS": 502,
+   "MISMATCH": 0,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 1.0,
+   "written": 0,
+   "secs": 0.01,
+   "rules": {
+    "SB998": {
+     "cases": 349,
+     "pass": 349,
+     "fail_pos": 0
+    },
+    "SB5": {
+     "cases": 243,
+     "pass": 243,
+     "fail_pos": 0
+    },
+    "SB4": {
+     "cases": 92,
+     "pass": 92,
+     "fail_pos": 0
+    },
+    "SB3": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    },
+    "SB11": {
+     "cases": 36,
+     "pass": 36,
+     "fail_pos": 0
+    },
+    "SB9": {
+     "cases": 38,
+     "pass": 38,
+     "fail_pos": 0
+    },
+    "SB8": {
+     "cases": 16,
+     "pass": 16,
+     "fail_pos": 0
+    },
+    "SB6": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "SB8a": {
+     "cases": 14,
+     "pass": 14,
+     "fail_pos": 0
+    },
+    "SB7": {
+     "cases": 10,
+     "pass": 10,
+     "fail_pos": 0
+    },
+    "SB10": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    }
+   }
+  },
+  "sentence@15.1.0": {
+   "kind": "sentence",
+   "version": "15.1.0",
+   "n": 512,
+   "PASS": 512,
+   "MISMATCH": 0,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 1.0,
+   "written": 0,
+   "secs": 0.01,
+   "rules": {
+    "SB998": {
+     "cases": 359,
+     "pass": 359,
+     "fail_pos": 0
+    },
+    "SB5": {
+     "cases": 248,
+     "pass": 248,
+     "fail_pos": 0
+    },
+    "SB4": {
+     "cases": 99,
+     "pass": 99,
+     "fail_pos": 0
+    },
+    "SB3": {
+     "cases": 6,
+     "pass": 6,
+     "fail_pos": 0
+    },
+    "SB11": {
+     "cases": 36,
+     "pass": 36,
+     "fail_pos": 0
+    },
+    "SB9": {
+     "cases": 46,
+     "pass": 46,
+     "fail_pos": 0
+    },
+    "SB8": {
+     "cases": 16,
+     "pass": 16,
+     "fail_pos": 0
+    },
+    "SB6": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "SB8a": {
+     "cases": 14,
+     "pass": 14,
+     "fail_pos": 0
+    },
+    "SB7": {
+     "cases": 10,
+     "pass": 10,
+     "fail_pos": 0
+    },
+    "SB10": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    }
+   }
+  },
+  "sentence@16.0.0": {
+   "kind": "sentence",
+   "version": "16.0.0",
+   "n": 512,
+   "PASS": 512,
+   "MISMATCH": 0,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 1.0,
+   "written": 0,
+   "secs": 0.01,
+   "rules": {
+    "SB998": {
+     "cases": 359,
+     "pass": 359,
+     "fail_pos": 0
+    },
+    "SB5": {
+     "cases": 248,
+     "pass": 248,
+     "fail_pos": 0
+    },
+    "SB4": {
+     "cases": 99,
+     "pass": 99,
+     "fail_pos": 0
+    },
+    "SB3": {
+     "cases": 6,
+     "pass": 6,
+     "fail_pos": 0
+    },
+    "SB11": {
+     "cases": 36,
+     "pass": 36,
+     "fail_pos": 0
+    },
+    "SB9": {
+     "cases": 46,
+     "pass": 46,
+     "fail_pos": 0
+    },
+    "SB8": {
+     "cases": 16,
+     "pass": 16,
+     "fail_pos": 0
+    },
+    "SB6": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "SB8a": {
+     "cases": 14,
+     "pass": 14,
+     "fail_pos": 0
+    },
+    "SB7": {
+     "cases": 10,
+     "pass": 10,
+     "fail_pos": 0
+    },
+    "SB10": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    }
+   }
+  },
+  "sentence@17.0.0": {
+   "kind": "sentence",
+   "version": "17.0.0",
+   "n": 512,
+   "PASS": 512,
+   "MISMATCH": 0,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 1.0,
+   "written": 0,
+   "secs": 0.01,
+   "rules": {
+    "SB4": {
+     "cases": 99,
+     "pass": 99,
+     "fail_pos": 0
+    },
+    "SB998": {
+     "cases": 359,
+     "pass": 359,
+     "fail_pos": 0
+    },
+    "SB3": {
+     "cases": 6,
+     "pass": 6,
+     "fail_pos": 0
+    },
+    "SB5": {
+     "cases": 248,
+     "pass": 248,
+     "fail_pos": 0
+    },
+    "SB9": {
+     "cases": 46,
+     "pass": 46,
+     "fail_pos": 0
+    },
+    "SB8": {
+     "cases": 16,
+     "pass": 16,
+     "fail_pos": 0
+    },
+    "SB11": {
+     "cases": 36,
+     "pass": 36,
+     "fail_pos": 0
+    },
+    "SB6": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "SB8a": {
+     "cases": 14,
+     "pass": 14,
+     "fail_pos": 0
+    },
+    "SB7": {
+     "cases": 10,
+     "pass": 10,
+     "fail_pos": 0
+    },
+    "SB10": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    }
+   }
+  },
+  "sentence@18.0.0": {
+   "kind": "sentence",
+   "version": "18.0.0",
+   "n": 512,
+   "PASS": 512,
+   "MISMATCH": 0,
+   "ERROR": 0,
+   "CRASH": 0,
+   "TIMEOUT": 0,
+   "pass_rate": 1.0,
+   "written": 0,
+   "secs": 0.01,
+   "rules": {
+    "SB4": {
+     "cases": 99,
+     "pass": 99,
+     "fail_pos": 0
+    },
+    "SB998": {
+     "cases": 359,
+     "pass": 359,
+     "fail_pos": 0
+    },
+    "SB3": {
+     "cases": 6,
+     "pass": 6,
+     "fail_pos": 0
+    },
+    "SB5": {
+     "cases": 248,
+     "pass": 248,
+     "fail_pos": 0
+    },
+    "SB9": {
+     "cases": 46,
+     "pass": 46,
+     "fail_pos": 0
+    },
+    "SB8": {
+     "cases": 16,
+     "pass": 16,
+     "fail_pos": 0
+    },
+    "SB11": {
+     "cases": 36,
+     "pass": 36,
+     "fail_pos": 0
+    },
+    "SB6": {
+     "cases": 4,
+     "pass": 4,
+     "fail_pos": 0
+    },
+    "SB8a": {
+     "cases": 14,
+     "pass": 14,
+     "fail_pos": 0
+    },
+    "SB7": {
+     "cases": 10,
+     "pass": 10,
+     "fail_pos": 0
+    },
+    "SB10": {
+     "cases": 2,
+     "pass": 2,
+     "fail_pos": 0
+    }
+   }
+  }
+ },
+ "restarts": 0
+}

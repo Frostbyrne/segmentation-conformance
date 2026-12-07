@@ -1,0 +1,36 @@
+# Unicode data: re-fetched and sha256-verified by data/fetch.sh (keep the script and pin list)
+data/*/
+!data/fetch.sh
+!data/SHA256SUMS
+
+# build outputs / downloaded toolchains (rebuilt by harness/<dir>/build.sh)
+__pycache__/
+*.pyc
+harness/*/vendor/
+harness/*/build/
+harness/*/.cache/
+harness/*/bin/
+harness/*/.venv/
+harness/*/js/node_modules/
+harness/*/dotnet/bin/
+harness/*/dotnet/obj/
+harness/*/rs/target/
+findings/repro/*/target/
+findings/repro/*/.cargo-home/
+
+# per-run logs (stderr of harness processes)
+results/logs/
+harness/*/vendor/
+harness/*/target/
+harness/*/node_modules/
+harness/*/.venv/
+harness/*/venv/
+harness/*/bin/
+harness/*/obj/
+harness/*/*/target/
+harness/*/*/bin/
+harness/*/*/obj/
+findings/repro/*/target/
+results/*.jsonl
+results/logs/
+__pycache__/

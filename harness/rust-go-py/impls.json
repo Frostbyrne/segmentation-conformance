@@ -1,0 +1,146 @@
+{
+ "impls": [
+  {
+   "name": "rust-unicode-segmentation",
+   "cmd": [
+    "{dir}/bin/seg-rs",
+    "unicode-segmentation"
+   ],
+   "version": "unicode-segmentation =1.13.3",
+   "note": "graphemes(true); split_word_bound_indices; split_sentence_bound_indices",
+   "timeout_s": 300
+  },
+  {
+   "name": "rust-unicode-linebreak",
+   "cmd": [
+    "{dir}/bin/seg-rs",
+    "unicode-linebreak"
+   ],
+   "version": "unicode-linebreak =0.1.5",
+   "note": "linebreaks(): Mandatory+Allowed",
+   "timeout_s": 300
+  },
+  {
+   "name": "rust-finl-unicode",
+   "cmd": [
+    "{dir}/bin/seg-rs",
+    "finl_unicode"
+   ],
+   "version": "finl_unicode =1.5.1",
+   "note": "grapheme_clusters::Graphemes",
+   "timeout_s": 300
+  },
+  {
+   "name": "rust-icu4x",
+   "cmd": [
+    "{dir}/bin/seg-rs",
+    "icu4x"
+   ],
+   "version": "icu_segmenter =2.4.0 (compiled_data, auto)",
+   "note": "stable defaults: GraphemeClusterSegmenter::new, WordSegmenter::new_auto, SentenceSegmenter::new",
+   "timeout_s": 300
+  },
+  {
+   "name": "rust-icu4x-line",
+   "cmd": [
+    "{dir}/bin/seg-rs",
+    "icu4x-line"
+   ],
+   "version": "icu_segmenter =2.4.0",
+   "note": "LineSegmenter::new_auto(LineBreakOptions::default()) = Strict/Normal, LSTM for SA; V1 rules (15.1-era)",
+   "timeout_s": 300
+  },
+  {
+   "name": "rust-icu4x-line-noncomplex",
+   "cmd": [
+    "{dir}/bin/seg-rs",
+    "icu4x-line-noncomplex"
+   ],
+   "version": "icu_segmenter =2.4.0",
+   "note": "LineSegmenter::new_for_non_complex_scripts; V1 rules",
+   "timeout_s": 300
+  },
+  {
+   "name": "rust-icu4x-neo",
+   "cmd": [
+    "{dir}/bin/seg-rs",
+    "icu4x-neo"
+   ],
+   "version": "icu_segmenter =2.4.0 (feature unstable)",
+   "note": "non-default: unstable new_neo* V2 data (Unicode 18)",
+   "timeout_s": 300
+  },
+  {
+   "name": "rust-icu4x-line17",
+   "cmd": [
+    "{dir}/bin/seg-rs",
+    "icu4x-line17"
+   ],
+   "version": "icu_segmenter =2.4.0 (feature unstable)",
+   "note": "non-default: unstable LineSegmenter::new_17_for_non_complex_scripts V3 data",
+   "timeout_s": 300
+  },
+  {
+   "name": "go-uniseg",
+   "cmd": [
+    "{dir}/bin/seg-go",
+    "uniseg"
+   ],
+   "version": "github.com/rivo/uniseg v0.4.7",
+   "note": "First{GraphemeCluster,Word,Sentence,LineSegment}InString",
+   "timeout_s": 300
+  },
+  {
+   "name": "go-uniseg-step",
+   "cmd": [
+    "{dir}/bin/seg-go",
+    "uniseg-step"
+   ],
+   "version": "github.com/rivo/uniseg v0.4.7",
+   "note": "combined StepString boundary flags",
+   "timeout_s": 300
+  },
+  {
+   "name": "py-regex",
+   "cmd": [
+    "{dir}/.venv/bin/python",
+    "-I",
+    "{dir}/py/seg_py.py",
+    "regex"
+   ],
+   "version": "regex==2026.12.6",
+   "note": "\\X grapheme; (?w)\\b default word boundaries",
+   "timeout_s": 300
+  },
+  {
+   "name": "py-grapheme",
+   "cmd": [
+    "{dir}/.venv/bin/python",
+    "-I",
+    "{dir}/py/seg_py.py",
+    "grapheme"
+   ],
+   "version": "grapheme==0.6.0",
+   "note": "grapheme.grapheme_lengths",
+   "timeout_s": 300
+  },
+  {
+   "name": "py-uniseg",
+   "cmd": [
+    "{dir}/.venv/bin/python",
+    "-I",
+    "{dir}/py/seg_py.py",
+    "uniseg"
+   ],
+   "version": "uniseg==0.10.1",
+   "note": "uniseg *_boundaries (pure Python, slow)",
+   "timeout_s": 300,
+   "batch": 2000
+  }
+ ],
+ "skipped": {
+  "PyICU": "pyicu 2.17 ships sdist only (no wheel); pyicu-binary has no cp314 wheel",
+  "golang.org/x/text": "v0.44.0 has no UAX #29 / UAX #14 segmentation package",
+  "unicode-segmentation unicode_word_indices / unicode_sentences": "filtered views (drop non-word / are subsets), not boundary sets; boundary-complete split_*_bound_indices used instead"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "impls": [
+  {
+   "name": "icu4c",
+   "cmd": [
+    "{dir}/build/seg_c",
+    "icu"
+   ],
+   "version": "system libicu 78.3 (pkg-config icu-uc)",
+   "note": "ubrk_open(UBRK_CHARACTER/WORD/SENTENCE/LINE, root locale \"\")"
+  },
+  {
+   "name": "libgrapheme",
+   "cmd": [
+    "{dir}/build/seg_c",
+    "libgrapheme"
+   ],
+   "version": "libgrapheme 2.0.2 (dl.suckless.org, sha256 pinned in build.sh)",
+   "note": "grapheme_next_{character,word,sentence,line}_break on code point arrays; README claims Unicode 15.0.0"
+  },
+  {
+   "name": "utf8proc",
+   "cmd": [
+    "{dir}/build/seg_c",
+    "utf8proc"
+   ],
+   "version": "utf8proc 2.12.0 (GitHub tag, sha256 pinned; utf8proc.c compiled in)",
+   "note": "utf8proc_grapheme_break_stateful; grapheme only"
+  },
+  {
+   "name": "node-intl-segmenter",
+   "cmd": [
+    "node",
+    "{dir}/js/seg.mjs",
+    "intl"
+   ],
+   "version": "Node v22 (PATH node) Intl.Segmenter, bundled V8/ICU (process.versions reported in info)",
+   "note": "locale und; grapheme/word/sentence (no line granularity in Intl.Segmenter)"
+  },
+  {
+   "name": "bun-intl-segmenter",
+   "cmd": [
+    "{dir}/vendor/bun/bun",
+    "{dir}/js/seg.mjs",
+    "intl"
+   ],
+   "version": "Bun 1.4.5 linux-x64 release binary (sha256 pinned), JavaScriptCore + bundled ICU 78 (icudt78l)",
+   "note": "locale und; grapheme/word/sentence"
+  },
+  {
+   "name": "graphemer",
+   "cmd": [
+    "node",
+    "{dir}/js/seg.mjs",
+    "graphemer"
+   ],
+   "version": "graphemer 1.4.0 (npm, exact pin, package-lock.json)",
+   "note": "splitGraphemes; README: Unicode 15"
+  },
+  {
+   "name": "grapheme-splitter",
+   "cmd": [
+    "node",
+    "{dir}/js/seg.mjs",
+    "grapheme-splitter"
+   ],
+   "version": "grapheme-splitter 1.0.4 (npm, exact pin)",
+   "note": "splitGraphemes; Unicode 10 per graphemer README (unmaintained since 2017)"
+  },
+  {
+   "name": "formatjs-intl-segmenter",
+   "cmd": [
+    "node",
+    "{dir}/js/seg.mjs",
+    "formatjs"
+   ],
+   "version": "@formatjs/intl-segmenter 12.3.5 (npm, exact pin)",
+   "note": "Segmenter class imported directly (no global polyfill); CLDR rule regexes; Unicode version not declared (reported empty -> latest)",
+   "unicode_override": "17.0.0",
+   "unicode_override_evidence": "tools/version_probe.py (character-data probe, independent of *BreakTest.txt): 60/60 letters new in 14.0-17.0 are ALetter, 0/60 letters new in 18.0 are; same signature as ICU 78.3 / Node Intl (Unicode 17.0)"
+  },
+  {
+   "name": "linebreak-js",
+   "cmd": [
+    "node",
+    "{dir}/js/seg.mjs",
+    "linebreak"
+   ],
+   "version": "linebreak 2.2.0 (npm, exact pin)",
+   "note": "LineBreaker.nextBreak positions; UNICODE_VERSION export reported"
+  }
+ ]
+}
