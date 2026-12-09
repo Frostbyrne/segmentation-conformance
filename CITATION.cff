@@ -10,3 +10,4 @@ license: MIT
 version: "1.0.0"
 date-released: "2026-12-07"
 keywords: [unicode, uax29, uax14, grapheme-cluster, line-breaking, conformance]
+doi: "10.5281/zenodo.25011730"
