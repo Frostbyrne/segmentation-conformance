@@ -1,5 +1,7 @@
 # segmentation-conformance
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011730.svg)](https://doi.org/10.5281/zenodo.25011730)
+
 Cross-implementation conformance lab for Unicode text segmentation
 (UAX #29 grapheme/word/sentence, UAX #14 line) against the official
 `*BreakTest.txt` files, Unicode 13.0.0 to 18.0.0.
